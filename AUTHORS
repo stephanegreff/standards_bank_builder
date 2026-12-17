@@ -1,0 +1,15 @@
+standards_bank_extraction - Personal standards bank builder for
+Bruker .d acquisitions: extracts MS1/MS2 spectra (stepping collision
+energies), UV spectra and retention indices from standard runs, and
+maintains an amendable bank (MGF, master CSV, UV file, methods table).
+
+Author:
+Stephane GREFF
+IMBE - Institut Mediterraneen de Biodiversite et d'Ecologie marine et continentale
+Aix-Marseille Universite, Marseille, France
+
+Development assisted by the Vibe AI assistant (Mistral AI),
+under the author's control.
+
+Funding: BEEMED project (ANSES PNR EST, grant BeeMed 22-EST-063).
+License: PolyForm Noncommercial 1.0.0 (see LICENSE).
