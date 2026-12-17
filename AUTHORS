@@ -1,4 +1,4 @@
-standards_bank_extraction - Personal standards bank builder for
+standards_bank_builder - Personal standards bank builder for
 Bruker .d acquisitions: extracts MS1/MS2 spectra (stepping collision
 energies), UV spectra and retention indices from standard runs, and
 maintains an amendable bank (MGF, master CSV, UV file, methods table).
